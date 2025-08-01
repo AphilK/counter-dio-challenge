@@ -119,4 +119,4 @@ Feel free to fork this repository and submit pull requests for improvements or a
 
 ## 📄 License
 
-This project is for educational purposes as part of DIO (Digital
+This project is for educational purposes as part of DIO (Digital Innovation One) coursework.
