@@ -1,0 +1,1 @@
+﻿public class IncorrectParamsException extends Exception {}
